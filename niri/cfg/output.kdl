@@ -13,6 +13,7 @@ output "LG Electronics LG ULTRAWIDE 0x0002B0EB" {
     scale 1.0
     transform "normal"
     // position x=0 y=0
+    focus-at-startup
 }
 
 output "Dell Inc. DELL U2212HM PF48H29J055L" {

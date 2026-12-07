@@ -64,14 +64,17 @@ control_center_placement = "floating"
 wallpaper_placement = "floating"
 session_placement = "floating"
 
+[shell.screenshot]
+directory = "/home/nico/Pictures/Screenshots"
+
 [theme]
 mode = "auto"
 source = "wallpaper"
 wallpaper_scheme = "faithful"
 
 [theme.templates]
-builtin_ids = [ "alacritty", "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
-community_ids = [ "pywalfox-beta4", "papirus-icons", "vscode" ]
+builtin_ids = [ "alacritty", "gtk3", "gtk4", "kcolorscheme", "luciole", "niri", "qt", "umbriel" ]
+community_ids = [ "libreoffice", "pywalfox-beta4", "vscode" ]
 
 [widget.active_window]
 title_scroll = "on_hover"

@@ -1,12 +1,34 @@
 [bar.default]
-background_opacity = 0.50
+background_opacity = 0.0
 capsule = true
 start = [ "workspaces", "active_window" ]
-center = [ "worldclock", "clock", "weather", "privacy" ]
-end = [ "media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "battery" ]
+center = [ "worldclock", "group:g1", "privacy" ]
+end = [ "media", "tray", "group:g2" ]
 margin_edge = 0
 margin_ends = 0
 radius = 0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "clock", "weather" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g2"
+    members = [ "notifications", "clipboard", "network", "bluetooth", "volume", "battery" ]
+    opacity = 1.0
+    padding = 6.0
 
 [control_center.calendar]
 show_events_card = false
@@ -51,7 +73,13 @@ panel_placement = "floating"
 locale = "jp-JP"
 
 [plugins]
-enabled = [ "nzlov/daily-wallpaper", "noctalia/world_clock", "thaer99ob/default-apps" ]
+enabled = [
+    "nzlov/daily-wallpaper",
+    "noctalia/world_clock",
+    "thaer99ob/default-apps",
+    "vn1k/icons",
+    "noctalia/umbriel-companion"
+]
 
 [shell]
 polkit_agent = true
@@ -74,7 +102,7 @@ wallpaper_scheme = "faithful"
 
 [theme.templates]
 builtin_ids = [ "alacritty", "gtk3", "gtk4", "kcolorscheme", "luciole", "niri", "qt", "umbriel" ]
-community_ids = [ "libreoffice", "pywalfox-beta4", "vscode" ]
+community_ids = [ "libreoffice", "pywalfox", "vscode" ]
 
 [widget.active_window]
 title_scroll = "on_hover"
@@ -86,11 +114,20 @@ hide_when_full = true
 format = "%a %d | %H:%M"
 vertical_format = "%H%n%M"
 
+[widget.media]
+hide_when_idle = true
+hide_when_no_media = true
+show_progress = true
+title_scroll = "always"
+
 [widget.network]
 show_label = false
 
 [widget.privacy]
 hide_inactive = true
+
+[widget.tray]
+icon_type = "symbolic"
 
 [widget.volume]
 show_label = false

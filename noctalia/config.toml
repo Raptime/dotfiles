@@ -64,7 +64,6 @@ auto_locate = true
 
 [lockscreen]
 fingerprint = false
-monitors = [ "eDP-1", "DP-7" ]
 
 [plugin_settings."noctalia/world_clock"]
 panel_placement = "floating"
@@ -94,6 +93,11 @@ session_placement = "floating"
 
 [shell.screenshot]
 directory = "/home/nico/Pictures/Screenshots"
+
+[shell.window_switcher]
+mru = true
+style = "icons"
+current_workspace_only = true
 
 [theme]
 mode = "auto"

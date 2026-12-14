@@ -41,10 +41,6 @@ PROTON_ENABLE_WAYLAND = "1"
 # https://docs.noctalia.dev/umbriel/outputs/
 #
 
-# Laptop
-[output.eDP-1]
-vrr = "fullscreen"
-
 # Workspace
 [workspaces]
 back_and_forth = true
@@ -72,6 +68,10 @@ border_width = 4
 #
 [input.keyboard]
 numlock_toggle = true
+
+[input.mouse]
+#accel_profile = "adaptive"
+accel_profile = "flat"
 
 [input.touchpad]
 tap = false
@@ -299,6 +299,7 @@ default_pinned = true
 [[window_rule]]
 match.app_id = "firefox"
 default_maximize = true
+windowed_fullscreen = true
 
 ## Games
 [[window_rule]]
@@ -313,6 +314,7 @@ default_workspace = "GAMES"
 [[window_rule]]
 match.app_id = "^steam_app_.*$"
 confine_pointer = true
+vrr = "fullscreen"
 default_workspace = "GAMES"
 
 # ==============================================================================

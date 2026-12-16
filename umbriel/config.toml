@@ -49,6 +49,7 @@ back_and_forth = true
 name = "GAMES"
 persistent = false
 layout.mode = "stacking"
+order = 0
 
 # ==============================================================================
 # Appearance
@@ -245,7 +246,7 @@ theme = "Bibata-Modern-Ice"
 # https://docs.noctalia.dev/umbriel/layout/
 [layout]
 mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
-gap = 16
+gap = 8
 extent_presets = [0.333, 0.5, 0.667]
 
 [layout.scrolling]

@@ -2,8 +2,8 @@
 background_opacity = 0.0
 capsule = true
 start = [ "workspaces", "active_window" ]
-center = [ "worldclock", "group:g1", "privacy" ]
-end = [ "media", "tray", "group:g2" ]
+center = [ "group:g1", "privacy" ]
+end = [ "media", "worldclock", "tray", "group:g2" ]
 margin_edge = 0
 margin_ends = 0
 radius = 0
@@ -17,7 +17,7 @@ radius = 0
     id = "g1"
     members = [ "clock", "weather" ]
     opacity = 1.0
-    padding = 6.0
+    padding = 16.0
 
     [[bar.default.capsule_group]]
     accordion = false

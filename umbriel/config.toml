@@ -302,7 +302,7 @@ match.app_id = "firefox"
 default_maximize = true
 windowed_fullscreen = true
 
-## Games
+## Game Launchers
 [[window_rule]]
 match.app_id = "steam"
 default_workspace = "GAMES"
@@ -311,9 +311,12 @@ default_workspace = "GAMES"
 match.app_id = "io.github.Faugus.faugus-launcher"
 default_workspace = "GAMES"
 
-# Keep game menus inside their window; a focus or workspace keybind releases the pointer.
+# Game Settings
+# Keep game menus inside their window
+# Open games in the correct workspace
+# Turn VRR on when fullscreen
 [[window_rule]]
-match.app_id = "^steam_app_.*$"
+match.app_id = "^steam_app_.*$|dota2"
 confine_pointer = true
 vrr = "fullscreen"
 default_workspace = "GAMES"

@@ -115,7 +115,7 @@ title_scroll = "on_hover"
 hide_when_full = true
 
 [widget.clock]
-format = "   %a %d    %H:%M"
+format = "  %a %d   %H:%M"
 vertical_format = "%H%n%M"
 
 [widget.media]

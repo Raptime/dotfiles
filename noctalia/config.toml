@@ -119,10 +119,10 @@ format = "  %a %d   %H:%M"
 vertical_format = "%H%n%M"
 
 [widget.media]
-hide_when_idle = true
+hide_when_idle = false
 hide_when_no_media = true
 show_progress = true
-title_scroll = "always"
+title_scroll = "while_playing"
 
 [widget.network]
 show_label = false

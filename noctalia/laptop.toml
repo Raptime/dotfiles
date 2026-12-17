@@ -1,0 +1,25 @@
+[idle]
+behavior_order = [ "dim", "lock", "screen-off", "suspend" ]
+pre_action_fade_seconds = 0
+
+[idle.behavior.dim]
+action = "command"
+command = "brightnessctl -s set 10%"
+resume_command = "brightnessctl -r"
+enabled = true
+timeout = 180.0
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 200.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 220.0
+
+[idle.behavior.suspend]
+action = "lock_and_suspend"
+enabled = true
+timeout = 300.0

@@ -33,6 +33,8 @@ QT_QPA_PLATFORMTHEME = "qt6ct"
 GTK_CURSOR_THEME = "Bibata-Modern-Ice"
 # wayland
 PROTON_ENABLE_WAYLAND = "1"
+# shader cache (AMD/INTEL)
+MESA_SHADER_CACHE_MAX_SIZE="10G"
 
 
 # ==============================================================================
@@ -231,9 +233,8 @@ theme = "Bibata-Modern-Ice"
 "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 
 ## Scratchpad
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Shift+Space" = { action = "window-toggle-scratchpad", repeat = false }
 "Mod+Space" = "scratchpad-toggle"
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Tab" = "scratchpad-focus-next"
 
 # ==============================================================================
